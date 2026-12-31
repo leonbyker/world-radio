@@ -1,0 +1,2 @@
+# The newest firmware. Upload world_radio_X.Y.bin first, then change this number.
+5.0

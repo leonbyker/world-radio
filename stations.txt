@@ -1,0 +1,39 @@
+# World Radio station list
+# One station per line:  short name | group | name | description | address
+#  - Lines starting with # are ignored.
+#  - The short name (a-z and 0-9) must be unique. Don't change it later: it's how
+#    each radio remembers its 5 stations. To fix a moved station, change only the address.
+#  - Only MP3 streams work.
+
+rsg | South African and Namibian | RSG | Afrikaans talk, drama and music | http://playerservices.streamtheworld.com/api/livestream-redirect/RSG.mp3
+jacaranda | South African and Namibian | Jacaranda FM | Pretoria, hits and Afrikaans pop | http://edge.iono.fm/xice/jacarandafm_live_medium.mp3
+5fm | South African and Namibian | 5FM | National youth hits | http://playerservices.streamtheworld.com/api/livestream-redirect/5FM.mp3
+947 | South African and Namibian | 947 | Joburg hits (was Highveld) | http://playerservices.streamtheworld.com/api/livestream-redirect/FM947.mp3
+kfm | South African and Namibian | Kfm 94.5 | Cape Town hits | http://playerservices.streamtheworld.com/api/livestream-redirect/KFM.mp3
+algoa | South African and Namibian | Algoa FM | Eastern and Southern Cape | http://edge.iono.fm/xice/54_high.mp3
+radio2000 | South African and Namibian | Radio 2000 | National, music and sport | http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO2000.mp3
+ofm | South African and Namibian | OFM | Bloemfontein, adult pop | http://edge.iono.fm/xice/ofm_live_medium.mp3
+kosmos | South African and Namibian | Kosmos 94.1 | Windhoek, Afrikaans | http://edge.iono.fm/xice/88_high.mp3
+
+702 | Talk and news | 702 | Joburg news and talk | http://playerservices.streamtheworld.com/api/livestream-redirect/FM702.mp3
+safm | Talk and news | SAfm | South Africa, national news and talk | http://playerservices.streamtheworld.com/api/livestream-redirect/SAFM.mp3
+bbcws | Talk and news | BBC World Service | World news, round the clock | http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+rte1 | Talk and news | RTE Radio 1 | Ireland, news and documentaries | http://icecast.rte.ie/radio1
+cbcyeg | Talk and news | CBC Radio One | Canada, Edmonton | https://playerservices.streamtheworld.com/api/livestream-redirect/CBXAM_CBC_SC
+
+gold | Decades | Gold | UK, oldies | http://media-ice.musicradio.com/GoldMP3
+heart70s | Decades | Heart 70s | UK, 70s hits | http://media-ice.musicradio.com/Heart70sMP3
+heart80s | Decades | Heart 80s | UK, 80s hits | http://media-ice.musicradio.com/Heart80sMP3
+heart90s | Decades | Heart 90s | UK, 90s pop | http://media-ice.musicradio.com/Heart90sMP3
+radiox90s | Decades | Radio X 90s | UK, 90s alternative and rock | http://media-ice.musicradio.com/RadioX90sMP3
+
+finemusic | Jazz and classical | Fine Music Radio | Cape Town, classical and jazz | http://edge.iono.fm/xice/fmr_live_medium.mp3
+swissjazz | Jazz and classical | Radio Swiss Jazz | Jazz, almost no talking | http://stream.srg-ssr.ch/m/rsj/mp3_128
+swissclass | Jazz and classical | Radio Swiss Classic | Classical, almost no talking | http://stream.srg-ssr.ch/m/rsc_de/mp3_128
+classicfm | Jazz and classical | Classic FM | UK, easygoing classical | http://media-ice.musicradio.com/ClassicFMMP3
+
+paradise | Music explorers | Radio Paradise | USA, hand-picked rock and world, no ads | http://stream.radioparadise.com/mp3-128
+kcrw24 | Music explorers | KCRW Eclectic24 | California, eclectic, all music | https://streams.kcrw.com/e24_mp3
+kink | Music explorers | KINK | Netherlands, alternative rock | http://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3
+
+hymns | Faith | Hymns Radio | USA, hymns round the clock | https://hymnsradio.com/stream
